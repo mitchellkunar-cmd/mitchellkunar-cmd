@@ -1,6 +1,6 @@
 ## Mitch Kunar
 
-I work as a forward-deployed engineer on ERP and supply chain implementations. I sit with the planners, buyers and accountants who use the system, find the work that's slowing them down, and build AI agents that take it over. Those agents run on the customer's live data in their own environment.
+I work as an AI Delivery Lead Consultant on ERP and supply chain implementations. I sit with the planners, buyers and accountants who use the system, find the work that's slowing them down, and build AI agents that take it over. Those agents run on the customer's live data in their own environment.
 
 I usually take an agent from the first conversation all the way to production:
 
