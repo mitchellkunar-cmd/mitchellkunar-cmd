@@ -5,11 +5,24 @@ I work as an AI Delivery Lead Consultant on ERP and supply chain implementations
 I usually take an agent from the first conversation all the way to production:
 
 - **Find the problem in the field.** I read the error logs, the nightly data loads and the planning output to find where people are losing time.
-- **Build against the real system.** The agents use the customer's actual APIs and data, not a demo.
+- **Build against the real system.** The agents call Fusion's actual REST APIs and are tested on demo and customer environments before release.
 - **Make it trustworthy.** Answers come from data the agent has actually read. A person approves anything the agent changes. Every path is tested before release, including bad input and prompt-injection attempts.
 - **Hand it over.** The users and their team get documentation and test results they can maintain.
 
 Most of my work runs on Oracle Fusion Cloud.
+
+### Agents on the Oracle Fusion AI Agent Marketplace
+
+Four of my enterprise agents are listed on the Oracle Fusion AI Agent Marketplace and deployed to production environments across Oracle's US customer base:
+
+| Agent | What it does |
+|---|---|
+| Supply Chain Planning Constraints Analyzer | Explains why a supply plan is late or short, across 10 constraint types |
+| Lot Exposure Assistant | Traces a lot through its genealogy to affected customers and stock, and places holds after approval |
+| AP Three-Way Match Agent | Matches invoices to purchase orders and receipts within tolerance, and routes mismatches to an approver |
+| Planning Measure Expression Co-Pilot | Writes, fixes and explains planning calculation formulas from plain English |
+
+Their source, plus the test suites for the constraints analyzer and lot exposure assistant, is in [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents).
 
 ### How I use Claude Code
 
@@ -24,8 +37,8 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 
 | Project | What it is |
 |---|---|
-| [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | Four enterprise agents listed on the Oracle Fusion AI Agent Marketplace, built in VS Code with Claude Code: supply plan constraints, lot traceability, AP three-way match and a planning formula copilot |
-| [erp-agents-v1](https://github.com/mitchellkunar-cmd/erp-agents-v1) | My earlier agents: purchasing and inventory agents built in the web designer, plus an invoice-numbering suite for Receivables |
+| [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | Source for the four marketplace agents above, with test suites for two of them |
+| [erp-agents-v1](https://github.com/mitchellkunar-cmd/erp-agents-v1) | My earlier agents, not on the marketplace: purchasing and inventory agents built in the web designer, plus an invoice-numbering suite for Receivables |
 | [ai-agent-builder](https://github.com/mitchellkunar-cmd/ai-agent-builder) | A web app that builds and debugs these agents from a plain-English description |
 | [fusion-ai-skills](https://github.com/mitchellkunar-cmd/fusion-ai-skills) | Claude Code skills for day-to-day Oracle work: reading error logs, data conversions, reports |
 | [autonomous-fusion-platform](https://github.com/mitchellkunar-cmd/autonomous-fusion-platform) | An architecture for running AI agents securely against an ERP, with a gateway that controls what data reaches the model |
