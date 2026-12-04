@@ -24,7 +24,7 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 
 | Project | What it is |
 |---|---|
-| [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | The agents I build in VS Code with Claude Code, including two listed on Oracle's AI Agent Marketplace (AP three-way match and a planning formula copilot), plus supply plan constraints and lot traceability |
+| [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | Four enterprise agents listed on the Oracle Fusion AI Agent Marketplace, built in VS Code with Claude Code: supply plan constraints, lot traceability, AP three-way match and a planning formula copilot |
 | [erp-agents-v1](https://github.com/mitchellkunar-cmd/erp-agents-v1) | My earlier agents: purchasing and inventory agents built in the web designer, plus an invoice-numbering suite for Receivables |
 | [ai-agent-builder](https://github.com/mitchellkunar-cmd/ai-agent-builder) | A web app that builds and debugs these agents from a plain-English description |
 | [fusion-ai-skills](https://github.com/mitchellkunar-cmd/fusion-ai-skills) | Claude Code skills for day-to-day Oracle work: reading error logs, data conversions, reports |
