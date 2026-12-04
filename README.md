@@ -18,14 +18,26 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 - **Custom skills.** I write Claude Code skills that capture hard-won domain knowledge: diagnosing failed data loads from raw logs, planning data conversions, mapping screens for UI migrations, building reports and generating agent workflows. Each one is grounded in confirmed field names and documented rules, so it doesn't guess.
 - **Agent development from start to finish.** I drive Oracle's AI Studio command-line tool through Claude Code to design workflows, write the code steps, run replay test suites and deploy to the customer environment. The agents in [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) were built this way.
 - **Team enablement.** I packaged a repeatable Claude Code and AI Studio setup for my team, with a setup script, operating rules and a written guide, so other consultants can build the same way.
-- **Apps on the Claude API.** I built [aias-agent-builder](https://github.com/mitchellkunar-cmd/aias-agent-builder) on the Claude API, backed by a curated knowledge base, to generate and debug agents from a plain-English description.
+- **Apps on the Claude API.** I built [ai-agent-builder](https://github.com/mitchellkunar-cmd/ai-agent-builder) on the Claude API, backed by a curated knowledge base, to generate and debug agents from a plain-English description.
 
 ### Projects
 
 | Project | What it is |
 |---|---|
 | [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | The agents I build in VS Code with Claude Code: supply plan constraints, lot traceability, AP three-way match, planning formula copilot, invoice numbering |
-| [aias-workflow-agents](https://github.com/mitchellkunar-cmd/aias-workflow-agents) | Agents for purchasing and inventory: three-way invoice match, PO status, inventory aging, min/max planning |
-| [aias-agent-builder](https://github.com/mitchellkunar-cmd/aias-agent-builder) | A web app that builds and debugs these agents from a plain-English description |
+| [erp-agents-v1](https://github.com/mitchellkunar-cmd/erp-agents-v1) | My earlier agents, built in the web designer: three-way invoice match, PO status, inventory aging, min/max planning |
+| [ai-agent-builder](https://github.com/mitchellkunar-cmd/ai-agent-builder) | A web app that builds and debugs these agents from a plain-English description |
 | [fusion-ai-skills](https://github.com/mitchellkunar-cmd/fusion-ai-skills) | Claude Code skills for day-to-day Oracle work: reading error logs, data conversions, reports |
 | [autonomous-fusion-platform](https://github.com/mitchellkunar-cmd/autonomous-fusion-platform) | An architecture for running AI agents securely against an ERP, with a gateway that controls what data reaches the model |
+
+### Certifications
+
+- Claude Certified Architect – Professional (Anthropic, 2026)
+- Oracle Fusion AI Agent Studio Developer Professional – Release 26-3 (Oracle, 2026)
+- Oracle Fusion AI Agent Studio Certified Developer Professional – Release 25-1 (Oracle, 2025)
+- Oracle Inventory Cloud 2026 Certified Implementation Professional (Oracle, 2026)
+- Oracle Fusion AI Studio Foundations (Oracle, 2025)
+
+---
+
+Midwest US · [LinkedIn](https://www.linkedin.com/in/mitchell-kunar) · mitchkunar@gmail.com
