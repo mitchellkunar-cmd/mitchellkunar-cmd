@@ -1,8 +1,24 @@
 ## Mitch Kunar
 
-I build AI agents for ERP and supply chain systems, the kind that read live business data and help planners, buyers and accountants do their jobs. I focus on agents people can trust: answers backed by real data, a person approving anything the agent changes, and tests on every path before release.
+I work as a forward-deployed engineer on ERP and supply chain implementations. I sit with the planners, buyers and accountants who use the system, find the work that's slowing them down, and build AI agents that take it over. Those agents run on the customer's live data in their own environment.
+
+I usually take an agent from the first conversation all the way to production:
+
+- **Find the problem in the field.** I read the error logs, the nightly data loads and the planning output to find where people are losing time.
+- **Build against the real system.** The agents use the customer's actual APIs and data, not a demo.
+- **Make it trustworthy.** Answers come from data the agent has actually read. A person approves anything the agent changes. Every path is tested before release, including bad input and prompt-injection attempts.
+- **Hand it over.** The users and their team get documentation and test results they can maintain.
 
 Most of my work runs on Oracle Fusion Cloud.
+
+### How I use Claude Code
+
+Claude Code is my main engineering tool, and I build tooling for it as well as with it.
+
+- **Custom skills.** I write Claude Code skills that capture hard-won domain knowledge: diagnosing failed data loads from raw logs, planning data conversions, mapping screens for UI migrations, building reports and generating agent workflows. Each one is grounded in confirmed field names and documented rules, so it doesn't guess.
+- **Agent development from start to finish.** I drive Oracle's AI Studio command-line tool through Claude Code to design workflows, write the code steps, run replay test suites and deploy to the customer environment. The agents in [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) were built this way.
+- **Team enablement.** I packaged a repeatable Claude Code and AI Studio setup for my team, with a setup script, operating rules and a written guide, so other consultants can build the same way.
+- **Apps on the Claude API.** I built [aias-agent-builder](https://github.com/mitchellkunar-cmd/aias-agent-builder) on the Claude API, backed by a curated knowledge base, to generate and debug agents from a plain-English description.
 
 ### Projects
 
