@@ -38,7 +38,7 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 | Project | What it is |
 |---|---|
 | [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | Source for the four marketplace agents above, with test suites for two of them |
-| [erp-agents-v1](https://github.com/mitchellkunar-cmd/erp-agents-v1) | My earlier agents, not on the marketplace: purchasing and inventory agents built in the web designer, plus an invoice-numbering suite for Receivables |
+| [erp-agents-v1](https://github.com/mitchellkunar-cmd/erp-agents-v1) | My earlier agents, not on the marketplace: purchasing and inventory agents built in the web designer, plus the Claims Numbering Assistant, which keeps two invoice sources from issuing duplicate transaction numbers |
 | [ai-agent-builder](https://github.com/mitchellkunar-cmd/ai-agent-builder) | A web app that builds and debugs these agents from a plain-English description |
 | [fusion-ai-skills](https://github.com/mitchellkunar-cmd/fusion-ai-skills) | Claude Code skills for day-to-day Oracle work: reading error logs, data conversions, reports |
 | [autonomous-fusion-platform](https://github.com/mitchellkunar-cmd/autonomous-fusion-platform) | An architecture for running AI agents securely against an ERP, with a gateway that controls what data reaches the model |
