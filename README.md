@@ -8,7 +8,7 @@ Most of my work runs on Oracle Fusion Cloud.
 
 | Project | What it is |
 |---|---|
-| [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | AI agents for supply planning, lot traceability and invoice numbering, each with a full test suite |
+| [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | The agents I build in VS Code with Claude Code: supply plan constraints, lot traceability, AP three-way match, planning formula copilot, invoice numbering |
 | [aias-workflow-agents](https://github.com/mitchellkunar-cmd/aias-workflow-agents) | Agents for purchasing and inventory: three-way invoice match, PO status, inventory aging, min/max planning |
 | [aias-agent-builder](https://github.com/mitchellkunar-cmd/aias-agent-builder) | A web app that builds and debugs these agents from a plain-English description |
 | [fusion-ai-skills](https://github.com/mitchellkunar-cmd/fusion-ai-skills) | Claude Code skills for day-to-day Oracle work: reading error logs, data conversions, reports |
