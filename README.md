@@ -26,7 +26,7 @@ Their source, plus the test suites for the constraints analyzer and lot exposure
 
 ### How I use Claude Code
 
-Claude Code is my main engineering tool, and I build tooling for it as well as with it.
+Claude Code is my main engineering tool, and I build tooling for it as well as with it I am a Claude Certified Architect - Professional
 
 - **Custom skills.** I write Claude Code skills that capture hard-won domain knowledge: diagnosing failed data loads from raw logs, planning data conversions, mapping screens for UI migrations, building reports and generating agent workflows. Each one is grounded in confirmed field names and documented rules, so it doesn't guess.
 - **Agent development from start to finish.** I drive Oracle's AI Studio command-line tool through Claude Code to design workflows, write the code steps, run replay test suites and deploy to the customer environment. The agents in [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) were built this way.
