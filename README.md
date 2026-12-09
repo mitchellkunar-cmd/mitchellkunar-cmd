@@ -19,8 +19,8 @@ Four of my enterprise agents are listed on the Oracle Fusion AI Agent Marketplac
 |---|---|
 | Supply Chain Planning Constraints Analyzer | Explains why a supply plan is late or short, across 10 constraint types |
 | Lot Exposure Assistant | Traces a lot through its genealogy to affected customers and stock, and places holds after approval |
-| AP Three-Way Match Agent | Matches invoices to purchase orders and receipts within tolerance, and routes mismatches to an approver |
-| Planning Measure Expression Co-Pilot | Writes, fixes and explains planning calculation formulas from plain English |
+| AP Three-Way Match Agent | Matches invoices to purchase orders and receipts within tolerance, and routes mismatches to an approver. Reduced invoice matching errors and processing time by 82.5% |
+| Planning Measure Expression Co-Pilot | Writes, fixes and explains planning calculation formulas from plain English. Cut calculation development from 3+ days to 2 minutes |
 
 Their source, plus the test suites for the constraints analyzer and lot exposure assistant, is in [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents).
 
@@ -31,7 +31,7 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 - **Custom skills.** I write Claude Code skills that capture hard-won domain knowledge: diagnosing failed data loads from raw logs, planning data conversions, mapping screens for UI migrations, building reports and generating agent workflows. Each one is grounded in confirmed field names and documented rules, so it doesn't guess.
 - **Agent development from start to finish.** I drive Oracle's AI Studio command-line tool through Claude Code to design workflows, write the code steps, run replay test suites and deploy to the customer environment. The agents in [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) were built this way.
 - **Team enablement.** I packaged a repeatable Claude Code and AI Studio setup for my team, with a setup script, operating rules and a written guide, so other consultants can build the same way.
-- **Apps on the Claude API.** I built [ai-agent-builder](https://github.com/mitchellkunar-cmd/ai-agent-builder) on the Claude API, backed by a curated knowledge base, to generate and debug agents from a plain-English description.
+- **Apps on the Claude API.** I built the [AIAS Workflow Builder Platform](https://github.com/mitchellkunar-cmd/aias-workflow-builder) on the Claude API, backed by a curated knowledge base, to generate and debug agents from a plain-English description.
 
 ### Projects
 
@@ -39,9 +39,9 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 |---|---|
 | [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | Source for the four marketplace agents above, with test suites for two of them |
 | [erp-agents-v1](https://github.com/mitchellkunar-cmd/erp-agents-v1) | My earlier agents, not on the marketplace: purchasing and inventory agents built in the web designer, plus the Claims Numbering Assistant, which keeps two invoice sources from issuing duplicate transaction numbers |
-| [ai-agent-builder](https://github.com/mitchellkunar-cmd/ai-agent-builder) | A web app that builds and debugs these agents from a plain-English description |
+| [AIAS Workflow Builder Platform](https://github.com/mitchellkunar-cmd/aias-workflow-builder) | A Next.js product on the Claude API that generates ready-to-import agents from plain-English requests, grounded in 77,000 real field names |
 | [fusion-ai-skills](https://github.com/mitchellkunar-cmd/fusion-ai-skills) | Claude Code skills for day-to-day Oracle work: reading error logs, data conversions, reports |
-| [autonomous-fusion-platform](https://github.com/mitchellkunar-cmd/autonomous-fusion-platform) | An architecture for running AI agents securely against an ERP, with a gateway that controls what data reaches the model |
+| [Secure Agent Platform](https://github.com/mitchellkunar-cmd/secure-agent-platform) | A secure gateway for AI on sensitive enterprise data: tokenizes sensitive values before they reach the model, enforces OPA policy and audit-logs every call. 473 tests |
 
 ### Certifications
 
@@ -53,4 +53,4 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 
 ---
 
-FLorida, US · [LinkedIn](https://www.linkedin.com/in/mitchell-kunar) · mitchkunar@gmail.com
+Florida, US · [LinkedIn](https://www.linkedin.com/in/mitchell-kunar) · mitchkunar@gmail.com
