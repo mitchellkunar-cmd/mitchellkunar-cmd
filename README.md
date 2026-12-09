@@ -53,4 +53,4 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 
 ---
 
-Midwest US · [LinkedIn](https://www.linkedin.com/in/mitchell-kunar) · mitchkunar@gmail.com
+FLorida, US · [LinkedIn](https://www.linkedin.com/in/mitchell-kunar) · mitchkunar@gmail.com
