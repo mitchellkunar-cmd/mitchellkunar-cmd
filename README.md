@@ -1,15 +1,23 @@
 ## Mitch Kunar
 
-I work as an AI Delivery Lead Consultant on ERP and supply chain implementations. I sit with the planners, buyers and accountants who use the system, find the work that's slowing them down, and build AI agents that take it over. Those agents run on the customer's live data in their own environment.
+AI Delivery Lead and Claude Certified Architect – Professional. I work the way a forward deployed engineer does: I embed with a customer's operations team, find the work that's costing them the most time, and ship AI agents into their live systems. That covers everything from the first discovery session through production and handover.
 
-I usually take an agent from the first conversation all the way to production:
+**Recent work**
 
-- **Find the problem in the field.** I read the error logs, the nightly data loads and the planning output to find where people are losing time.
-- **Build against the real system.** The agents call Fusion's actual REST APIs and are tested on demo and customer environments before release.
-- **Make it trustworthy.** Answers come from data the agent has actually read. A person approves anything the agent changes. Every path is tested before release, including bad input and prompt-injection attempts.
-- **Hand it over.** The users and their team get documentation and test results they can maintain.
+- **4 production agents** on a vendor marketplace. The AP three-way match agent cut matching errors and processing time by 82.5%. The planning co-pilot cut calculation development from 3+ days to 2 minutes.
+- **[Secure Agent Platform](https://github.com/mitchellkunar-cmd/secure-agent-platform):** a Go gateway that tokenizes sensitive data before it reaches the model, enforces OPA policy and logs every call for audit. It has 473 tests.
+- **[AIAS Workflow Builder](https://github.com/mitchellkunar-cmd/aias-workflow-builder):** a Claude API app that generates ready-to-import agents, grounded in 77,000 real field names.
 
-Most of my work runs on Oracle Fusion Cloud, but the patterns aren't Oracle-specific. They include a gateway that keeps sensitive data away from the model, writes that wait for human approval, and replay test suites that include prompt-injection attacks. Those carry over to any system of record.
+**Stack:** Python · Go · TypeScript/Next.js · SQL · Java · Claude API · MCP · RAG · FastAPI · REST · Docker · Kubernetes · Terraform · n8n
+
+### How I work
+
+- **Find the problem in the field.** I sit with companies to understand where their ERP or legacy systems are slowing them down. I take requirements and use purpose-built Claude skills to run gap analyses on their process/requirement and system capability to identify gaps where AI solutions may fit.
+- **Prove it works before scaling it.** I build a working version against the customer's live APIs and their own data, so the team reacts to something real and not a slide. Their feedback goes straight back into the build until it handles the edge cases their business actually runs into.
+- **Deploy it so people trust it.** Every answer traces back to a record the agent actually read. Nothing is written to the system of record without a person's approval. Before go-live I test bad input, missing data and prompt-injection attempts.
+- **Measure the outcome and hand it over.** I measure results against the customer's own baseline. The team gets documentation and a test suite so they can run and extend it without me.
+
+The systems change from one customer to the next, but the patterns hold. Keep sensitive data away from the model. Make every write wait for a person. Test every path, including attacks, before release.
 
 ### Agents on the Oracle Fusion AI Agent Marketplace
 
