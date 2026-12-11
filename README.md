@@ -1,6 +1,6 @@
 ## Mitch Kunar
 
-AI Delivery Lead and Claude Certified Architect – Professional. I work the way a forward deployed engineer does: I embed with a customer's operations team, find the work that's costing them the most time, and ship AI agents into their live systems. That covers everything from the first discovery session through production and handover.
+AI Delivery Lead and Claude Certified Architect – Professional. I embed with a customer's operations team, find the work that's costing them the most time, effort, and difficulty and ship AI agents into their live systems. My experience covers everything from the first discovery session through production and handover.
 
 **Recent work**
 
