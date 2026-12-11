@@ -9,7 +9,7 @@ I usually take an agent from the first conversation all the way to production:
 - **Make it trustworthy.** Answers come from data the agent has actually read. A person approves anything the agent changes. Every path is tested before release, including bad input and prompt-injection attempts.
 - **Hand it over.** The users and their team get documentation and test results they can maintain.
 
-Most of my work runs on Oracle Fusion Cloud.
+Most of my work runs on Oracle Fusion Cloud, but the patterns aren't Oracle-specific. They include a gateway that keeps sensitive data away from the model, writes that wait for human approval, and replay test suites that include prompt-injection attacks. Those carry over to any system of record.
 
 ### Agents on the Oracle Fusion AI Agent Marketplace
 
