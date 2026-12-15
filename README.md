@@ -4,11 +4,12 @@ AI Delivery Lead and Claude Certified Architect – Professional. I embed with a
 
 **Recent work**
 
+- **[Regulated Documents Agent](https://github.com/mitchellkunar-cmd/regulated-docs-agent)** ([v0.4.0 release](https://github.com/mitchellkunar-cmd/regulated-docs-agent/releases/tag/v0.4.0) · [case study](https://github.com/mitchellkunar-cmd/regulated-docs-agent/blob/v0.4.0/docs/CASE_STUDY.md)): an independent research prototype, not a production deployment, for evaluation-driven regulatory document intelligence over FDA manufacturing regulations and insurance policies. It uses hybrid retrieval, PostgreSQL/pgvector, grounded generation that cites the exact section behind every claim, and an experimental semantic-verification layer, with each choice measured against accuracy, cost, latency and reliability. The default architecture answered 86.8% of development-benchmark question-runs correctly (190 of 219; not yet independently validated). It ships with 285 automated tests, 78 preserved benchmark runs, a research workspace, an evaluation dashboard and a human-review interface.
 - **4 production agents** on a vendor marketplace. The AP three-way match agent cut matching errors and processing time by 82.5%. The planning co-pilot cut calculation development from 3+ days to 2 minutes.
 - **[Secure Agent Platform](https://github.com/mitchellkunar-cmd/secure-agent-platform):** a Go gateway that tokenizes sensitive data before it reaches the model, enforces OPA policy and logs every call for audit. It has 473 tests.
 - **[AIAS Workflow Builder](https://github.com/mitchellkunar-cmd/aias-workflow-builder):** a Claude API app that generates ready-to-import agents, grounded in 77,000 real field names.
 
-**Stack:** Python · Go · TypeScript/Next.js · SQL · Java · Claude API · MCP · RAG · FastAPI · REST · Docker · Kubernetes · Terraform · n8n
+**Stack:** Python · Go · TypeScript/Next.js · SQL · PostgreSQL/pgvector · Java · Claude API · MCP · RAG · LLM evaluation · FastAPI · REST · Docker · Kubernetes · Terraform · n8n
 
 ### How I work
 
@@ -45,6 +46,7 @@ Claude Code is my main engineering tool, and I build tooling for it as well as w
 
 | Project | What it is |
 |---|---|
+| [regulated-docs-agent](https://github.com/mitchellkunar-cmd/regulated-docs-agent) | Independent research prototype: source-cited answers over FDA manufacturing regulations and insurance policies, with hybrid retrieval, PostgreSQL/pgvector, grounded generation and experimental semantic verification. 285 tests, 78 hash-verified benchmark runs, and reproducible CI with secret and dependency scanning. [v0.4.0 release](https://github.com/mitchellkunar-cmd/regulated-docs-agent/releases/tag/v0.4.0) · [case study](https://github.com/mitchellkunar-cmd/regulated-docs-agent/blob/v0.4.0/docs/CASE_STUDY.md) |
 | [enterprise-ai-agents](https://github.com/mitchellkunar-cmd/enterprise-ai-agents) | Source for the four marketplace agents above, with test suites for two of them |
 | [erp-agents-v1](https://github.com/mitchellkunar-cmd/erp-agents-v1) | My earlier agents, not on the marketplace: purchasing and inventory agents built in the web designer, plus the Claims Numbering Assistant, which keeps two invoice sources from issuing duplicate transaction numbers |
 | [AIAS Workflow Builder Platform](https://github.com/mitchellkunar-cmd/aias-workflow-builder) | A Next.js product on the Claude API that generates ready-to-import agents from plain-English requests, grounded in 77,000 real field names |
